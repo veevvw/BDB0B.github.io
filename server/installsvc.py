@@ -23,8 +23,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 STORE = "/var/lib/installsvc"
 REPO_DIR = os.path.join(STORE, "repo")
-REPO_URL = "git@github.com:O87l/O87l.github.io.git"
-PAGES_BASE = "https://o87l.github.io"
+REPO_URL = "git@github.com:BDB0B/BDB0B.github.io.git"
+PAGES_BASE = "https://BDB0B.github.io"
 GIT_ENV = dict(
     os.environ,
     GIT_SSH_COMMAND=(
